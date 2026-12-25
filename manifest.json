@@ -1,7 +1,8 @@
 {
   "name": "Sorties expos et théâtre de 2027",
   "short_name": "Mes sorties 2027 ✨",
-  "start_url": "/culture/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#f8f8f8",
   "theme_color": "#000000",
