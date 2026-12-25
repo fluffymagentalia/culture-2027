@@ -147,7 +147,7 @@
   </div>
 
   <script>
-    let sorties = JSON.parse(localStorage.getItem('sorties-2027')) || [];
+    let sorties = JSON.parse(localStorage.getItem('sorties2027')) || [];
 
     function rendersorties() {
   const list = document.getElementById('sorties-list');
@@ -181,7 +181,7 @@
       }
 
       sorties.push({ title, poster, place, date, note });
-      localStorage.setItem('sorties-2027', JSON.stringify(sorties));
+      localStorage.setItem('sorties2027', JSON.stringify(sorties));
       document.getElementById('title').value = '';
       document.getElementById('poster').value = '';
       document.getElementById ('place').value = '';
@@ -194,7 +194,7 @@
     function deletesortie(index) {
   if (confirm('Supprimer ce sortie ?')) {
     sorties.splice(index, 1); // Supprime le sortie à l'index donné
-    localStorage.setItem('sorties-2027', JSON.stringify(sorties)); // Sauvegarde
+    localStorage.setItem('sorties2027', JSON.stringify(sorties)); // Sauvegarde
     rendersorties(); // Rafraîchit l'affichage
   }
 }
